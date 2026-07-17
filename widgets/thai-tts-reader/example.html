@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<title>Thai TTS Reader Widget - Demo</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Sarabun", sans-serif; max-width: 680px; margin: 40px auto; padding: 0 16px; line-height: 1.7; }
+  h1 { font-size: 20px; }
+</style>
+</head>
+<body>
+
+<h1>ตัวอย่างการใช้งาน Thai TTS Reader Widget</h1>
+
+<article id="content">
+  <p>
+    สวัสดีครับ นี่คือตัวอย่างบทความภาษาไทยสำหรับทดสอบวิดเจ็ตอ่านออกเสียง
+    วิดเจ็ตนี้ใช้ Web Speech API ซึ่งเป็นฟีเจอร์มาตรฐานที่มากับเบราว์เซอร์
+    โดยไม่ต้องพึ่งพา API key หรือบริการเสียเงินใด ๆ
+  </p>
+  <p>
+    ตัวอย่างการผสมภาษา: Flowise เป็น open source low-code platform
+    สำหรับสร้าง LLM application เราสามารถใช้ widget นี้เพื่อ read content
+    ที่มีทั้งภาษาไทยและ English ปะปนกันได้ในบทความเดียว
+  </p>
+  <p>
+    เมื่อกดปุ่ม "อ่านให้ฟัง" ระบบจะอ่านเฉพาะข้อความที่มองเห็นได้บนหน้าเว็บ
+    โดยข้าม HTML tag, script และ style ออกไปทั้งหมด
+  </p>
+</article>
+
+<!-- Embed snippet: point data-target at the CSS selector of the element to read -->
+<script src="./thai-tts-widget.js" data-target="#content"></script>
+
+</body>
+</html>
